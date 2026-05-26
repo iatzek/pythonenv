@@ -1,8 +1,8 @@
-2026.05.26
+🇵🇱 Polski | 🇬🇧 [English](README.md)
 
 # Przygotowanie środowiska dla MS Windows
 
-## 1. interpreter python
+## 1. Interpreter Python
 
 1. Uruchom terminal (cmd.exe).
 2. Wydaj polecenie ```python```. Jeżeli interpreter jest dostępny (i się uruchomi), można z niego wyjść np. poprzez ```exit```. Jeżeli nie, system zaproponuje instalację Pythona przygotowaną przez producenta Windows.
@@ -10,7 +10,7 @@
 
 __Uwaga:__ zainstalowany pakiet dostarcza zarówno intrpreter ```python```, jak i metainterpreter ```py``` (pozwala na wykonywanie pewnych operacji w oderwaniu od konkretnej wersji pythona, np. 3.12 vs 3.13).
 
-## 2. środowisko wirtualne
+## 2. Środowisko wirtualne
 
 Zainstalowany jw. interpreter nie dostarcza bibliotek. Zgodnie z zaleceniami powinno się instalować w tzw. środowiskach wirtualnych.
 
